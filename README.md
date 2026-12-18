@@ -38,3 +38,11 @@ Open `index.html` in a browser, or use VS Code Live Server. Test all pages and t
 
 ## Review checklist
 Header/menu, links, homepage sections, mobile layouts, images, contact form, WhatsApp link, spelling, verified content, browser console.
+
+
+## Internal editorial handover (not shown on website)
+- The two construction images were recovered from a saved WordPress homepage. Their project ownership, project titles and locations are not established. The website presents them as general infrastructure imagery, not completed-project proof.
+- Phone number and Hyderabad location originate from the saved site; confirm with Bhagavathi Infra before official publication.
+- Vision and mission are polished draft wording and require company approval.
+- The site is an unofficial iNext Digital concept; a single visible banner and noindex remain in place.
+- Contact form opens WhatsApp with a prefilled message; it does not store enquiries on a server.
